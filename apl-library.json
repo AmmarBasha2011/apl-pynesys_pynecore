@@ -1,0 +1,20 @@
+{
+  "name": "pynesys_pynecore",
+  "package": "pynesys-pynecore",
+  "version": "1.0.0",
+  "title": "مكتبة pynesys_pynecore — مكتبة pynecore للغة APL للغة APL",
+  "description": "مكتبة pynecore للغة APL. كلمات عربية للغة APL تلف حزمة pynecore.",
+  "entry": "pynesys_pynecore_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pynesys-pynecore"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pynesys_pynecore"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pynesys_pynecore"
+}
